@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Quiero Participar!</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    
+     <header> 
+        <div class="barra">
+           
+            <div>
+                <h1 id="logo">
+                    <a href="index.html">Sticker Fest</a>
+                </h1>
+            </div>
+
+            <nav class="navegacion">
+                <ul>
+                    <li><a href="acercadelevento.html">Acerca del Evento</a></li>
+                    <li><a href="fechas.html">Fechas</a></li>
+                    <li><a href="quieroparticipar.html">¡Quiero Participar!</a></li>
+                    <li><a href="#contactomail">Contacto</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </nav>
+
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="quieroparticipar"> 
+            <h2>¡Quiero Participar!</h2>
+            <p>Si te interesa participar con tu proyecto de alguno de nuestros próximos eventos, completá estos datos para que podamos ponernos en contacto.</p>
+        </section>
+
+        <section class="formulario">
+
+            <form action="quieroparticipar.html" method="post">
+
+                <div class="columnas-formulario">
+    
+                <!-- Datos del Proyecto -->
+                <fieldset class="grupo-formulario">
+                <legend>Datos del Proyecto</legend>
+      
+                <div class="campo">
+                 <label for="nombre-proyecto">Nombre del proyecto</label>
+                 <input type="text" id="nombre-proyecto" name="nombre-proyecto" required>
+                </div>
+
+                <div class="campo">
+                 <label for="instagram-proyecto">URL del perfil de Instagram</label>
+                 <input type="url" id="instagram-proyecto" name="instagram-proyecto">
+                </div>
+
+                <div class="campo">
+                 <label for="web-proyecto">URL de la tienda o sitio web</label>
+                 <input type="url" id="web-proyecto" name="web-proyecto">
+                </div>
+
+               </fieldset>
+
+                <!-- Datos del Contacto -->
+               <fieldset class="grupo-formulario">        
+               <legend>Datos del Contacto</legend>
+      
+               <div class="campo">
+                 <label for="nombre-contacto">Nombre y apellido</label>
+                 <input type="text" id="nombre-contacto" name="nombre-contacto" required>
+               </div>
+
+               <div class="campo">
+                 <label for="email-contacto">Correo electrónico</label>
+                 <input type="email" id="email-contacto" name="email-contacto" required>
+              </div>
+
+              <div class="campo">
+                 <label for="tel-contacto">Teléfono</label>
+                 <input type="tel" id="tel-contacto" name="tel-contacto">
+              </div>
+
+             </fieldset>
+
+             </div>
+
+             <div class="contenedor-boton">
+               <button type="submit" class="boton-enviar">Enviar</button>
+             </div>
+
+            </form>
+        </section>
+        
+    </main>
+
+    <footer>
+
+        <div class="footer-contenedor">
+
+            <div class="footer-arriba" id="contactomail">
+
+                <h3>CONTACTANOS:</h3>
+                <a href="https://workspace.google.com/intl/es-419/gmail/" target="_blank">stickerfest.ar@gmail.com</a>
+
+                <h3>SEGUINOS EN REDES</h3>
+                <a href="https://www.instagram.com/?hl=es" target="_blank"> <img src="Imagenes/icono_instagram.png" alt="Icono instagram"> stickerfest.ar</a>
+
+                <a href="https://www.facebook.com/" target="_blank"> <img src="Imagenes/icono_facebook.png" alt="Icono facebook"> Sticker Fest Argentina</a>
+
+            </div>
+
+            <div class="footer-abajo">
+
+                <img src="Imagenes/estrella_icono.png" alt="Icono estrella">
+                <p>Politicas de Privacidad</p>
+                <p>Términos y Condiciones</p>
+                <p>© 2026. Sticker Fest Arg. All rights reserved.</p>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
