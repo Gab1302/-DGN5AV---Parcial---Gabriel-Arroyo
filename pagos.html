@@ -38,5 +38,227 @@
         </div>
     </header>
 
+    <main class="pagos-contenedor">
+    
+    <div class="barra-pagos">
+        <h2>Proceso de Pago</h2>
+    </div>
+
+    
+    <section class="pasarela-caja">
+        
+        <!-- BARRA DE PASOS -->
+        <div class="pasarela-tabs">
+            <div class="tab-item activo" id="tab-1">
+                <img src="Imagenes/persona_blanca.png" alt="Paso 1" class="icono-tab icono-blanco">
+                <img src="Imagenes/persona_lila.png" alt="Paso 1 activo" class="icono-tab icono-lila">
+            </div>
+            <div class="tab-item" id="tab-2">
+                <img src="Imagenes/tarjeta_blanca.png" alt="Paso 2" class="icono-tab icono-blanco">
+                <img src="Imagenes/tarjeta_lila.png" alt="Paso 2 activo" class="icono-tab icono-lila">
+            </div>
+            <div class="tab-item" id="tab-3">
+                <img src="Imagenes/verificacion_blanca.png" alt="Paso 3" class="icono-tab icono-blanco">
+                <img src="Imagenes/verificacion_lila.png" alt="Paso 3 activo" class="icono-tab icono-lila">
+            </div>
+        </div>
+
+        <!-- (PASO 1) DATOS DEL DONANTE -->
+        <div class="paso-contenido activo" id="paso-1">
+            <h3 class="subtitulo-paso">Datos del Donante</h3>
+            
+            <div class="fila-inputs-2">
+                <div class="campo-grupo">
+                    <label for="input-nombre">Nombre y Apellido</label>
+                    <input type="text" id="input-nombre" placeholder="Ej: Gabriel Arroyo">
+                </div>
+                <div class="campo-grupo">
+                    <label for="input-correo">Correo Electrónico</label>
+                    <input type="email" id="input-correo" placeholder="Ej: correo@gmail.com">
+                </div>
+            </div>
+
+            <div class="aviso-info">
+                <img src="Imagenes/informacion_lila.png" alt="Información" class="icono-info-png">
+                <p>Con estos mismos datos se retirarán los tickets en la entrada del evento.</p>
+            </div>
+
+            <h3 class="subtitulo-paso">Tickets</h3>
+            
+            <div class="fila-inputs-tickets">
+                <div class="campo-grupo">
+                    <label>Cantidad de Tickets</label>
+                    <div class="contador-tickets">
+                        <button type="button" id="btn-restar" class="btn-cant">−</button>
+                        <input type="text" id="input-cantidad" value="1" readonly>
+                        <button type="button" id="btn-sumar" class="btn-cant">+</button>
+                    </div>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="input-fecha">Fecha de Asistencia</label>
+                    <input type="date" id="input-fecha" value="2026-12-05">
+                </div>
+            </div>
+
+            <div class="navegacion-pasos">
+                <button type="button" class="btn-flecha btn-prev" disabled>&#10094;</button>
+                <button type="button" class="btn-flecha btn-next" id="ir-paso-2">&#10095;</button>
+            </div>
+        </div>
+
+        <!-- (PASO 2) MÉTODO DE PAGO -->
+        <div class="paso-contenido" id="paso-2">
+            <h3 class="subtitulo-paso">Elegí el Método de Pago</h3>
+
+            <div class="metodos-grid">
+                
+                <a href="https://mercadopago.com.ar" target="_blank" class="metodo-opcion" title="Pagar en Mercado Pago">
+                    <img src="Imagenes/mercadopago_opcion.png" alt="Mercado Pago">
+                </a>
+
+                <button type="button" class="metodo-opcion activo" id="btn-opcion-tarjeta">
+                    <img src="Imagenes/tarjetas_opcion.png" alt="Tarjetas de Crédito o Débito">
+                </button>
+
+            </div>
+
+            <div id="formulario-tarjeta">
+                <h3 class="subtitulo-paso">Datos de la Tarjeta</h3>
+                <div class="fila-inputs-3">
+                    <div class="campo-grupo">
+                        <label for="input-num-tarjeta">N° de Tarjeta</label>
+                        <input type="text" id="input-num-tarjeta" placeholder="0000 0000 0000 0000" maxlength="19">
+                    </div>
+                    <div class="campo-grupo">
+                        <label for="input-caducidad">Fecha de Caducidad</label>
+                        <input type="text" id="input-caducidad" placeholder="MM/AA" maxlength="5">
+                    </div>
+                    <div class="campo-grupo">
+                        <label for="input-cvv">Código de Seguridad</label>
+                        <div class="cvv-contenedor">
+                            <input type="text" id="input-cvv" placeholder="123" maxlength="4">
+                            <img src="Imagenes/informacion_lila.png" alt="Info CVV" class="icono-info-png" title="Los 3 o 4 dígitos al dorso de tu tarjeta">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="navegacion-pasos">
+                <button type="button" class="btn-flecha btn-prev" id="volver-paso-1">&#10094;</button>
+                <button type="button" class="btn-flecha btn-next" id="ir-paso-3">&#10095;</button>
+            </div>
+        </div>
+
+        <!-- (PASO 3) VERIFICACIÓN DE DATOS -->
+        <div class="paso-contenido" id="paso-3">
+            <h3 class="subtitulo-paso">Verificación de datos</h3>
+
+            <p class="grupo-label">Datos del donante</p>
+            <div class="fila-inputs-2">
+                <div class="dato-resumen">
+                    <strong>A Nombre:</strong> <span id="resumen-nombre">Gabriel Arroyo</span>
+                </div>
+                <div class="dato-resumen">
+                    <strong>E-mail:</strong> <span id="resumen-correo">jgabriel130202@gmail.com</span>
+                </div>
+            </div>
+
+            <p class="grupo-label">Datos de la compra</p>
+            <div class="fila-inputs-3">
+                <div class="dato-resumen">
+                    <strong>Cantidad:</strong> <span id="resumen-cantidad">1 Ticket</span>
+                </div>
+                <div class="dato-resumen">
+                    <strong>Tipo:</strong> <span id="resumen-tipo">Golden Ticket</span>
+                </div>
+                <div class="dato-resumen">
+                    <strong>Fecha:</strong> <span id="resumen-fecha">05/12/26</span>
+                </div>
+            </div>
+
+            <label class="check-confirmacion">
+                <img src="Imagenes/informacion_lila.png" alt="Información" class="icono-info-png">
+                <span>Confirmación de datos</span>
+                <input type="checkbox" id="check-datos">
+            </label>
+
+            <div class="navegacion-pasos">
+                <button type="button" class="btn-pill-violeta" id="btn-confirmar-compra">Comprar</button>
+            </div>
+        </div>
+
+        <!-- (PASO 4) CONFIRMACIÓN DE PAGO -->
+        <div class="paso-contenido paso-final" id="paso-4">
+            <div class="sello-confirmado">
+                <svg viewBox="0 0 24 24" width="95" height="95" fill="#7D75F5">
+                    <path d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/>
+                </svg>
+            </div>
+
+            <h2 class="titulo-confirmado">¡Pago Confirmado!</h2>
+
+            <div class="ticket-comprobante">
+                <p><strong>Ticket:</strong> <span id="final-tipo">Golden Ticket</span></p>
+                <p><strong>Fecha:</strong> <span id="final-fecha">05/12/26</span></p>
+                <p><strong>Transacción ID:</strong> <span id="final-id">12345678</span></p>
+            </div>
+
+            <div class="navegacion-pasos">
+                <a href="carrito.html" class="btn-pill-violeta">Ver Compra</a>
+            </div>
+        </div>
+
+    </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-contenedor">
+
+            <div class="footer-arriba" id="contactomail">
+
+                <div class="grupo-contacto">
+                 <h3>CONTACTANOS:</h3>
+                 <a href="https://workspace.google.com/intl/es-419/gmail/" target="_blank" class="botonmail">stickerfest.ar@gmail.com</a>
+                </div>  
+
+                <div class="grupo-redes">
+                 <h3>SEGUINOS EN REDES:</h3>
+
+                 <div class="redes-enlaces">
+                 <a href="https://www.instagram.com/?hl=es" target="_blank"> <img src="Imagenes/icono_instagram.png" alt="Icono instagram"> stickerfest.ar</a>
+
+                 <a href="https://www.facebook.com/" target="_blank"> <img src="Imagenes/icono_facebook.png" alt="Icono facebook"> Sticker Fest Argentina</a>
+                 </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-abajo">
+
+                <div class="legales-izq">
+                 <img src="Imagenes/estrella_icono.png" alt="Icono estrella" class="iconoestrella">
+                 <a href="#">Políticas de Privacidad</a>
+                 <span class="separador">|</span>
+                 <a href="#">Términos y Condiciones</a>
+                </div>
+
+                <div>
+                 <p class="copyright">© 2026. Sticker Fest Arg. All rights reserved.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
     <script src="script.js"></script>
+
+
 </body>
+</html>

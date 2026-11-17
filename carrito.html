@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sticker Fest</title>
-   <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
 
@@ -38,5 +38,148 @@
         </div>
     </header>
 
+    <main class="carrito-contenedor">
+    
+        <section class="barra-pagos">
+          <h2>Tus Compras</h2>
+        </section>
+
+    
+        <div class="carrito-caja">
+        
+        <div class="carrito-header-blanco">
+            <p>Aquí podrás ver las compras de tus tickets</p>
+        </div>
+
+        <!-- Cuerpo Gris -->
+        <div class="carrito-body-gris">
+            
+            <!-- Grilla de Tickets -->
+            <div class="compras-grid">
+                
+                <!-- Compra 1: Golden Ticket -->
+                <div class="compra-card tipo-golden">
+                    <div class="compra-card-top">
+                        <div class="ticket-badge-box">
+                            <img src="Imagenes/ticket_icono.png" alt="Ícono Ticket">
+                        </div>
+                        <div class="compra-info">
+                            <h4>Golden Ticket</h4>
+                            <p>Cantidad: 2</p>
+                            <p>Válido hasta: Febrero 2027</p>
+                        </div>
+                    </div>
+
+                    <button class="btn-ver-detalles" type="button">
+                     <span>VER DETALLES</span>
+                     <img src="Imagenes/flecha_icono.png" alt="Desplegar detalles" class="flecha-detalle">
+                    </button>
+
+                    <div class="compra-detalles-lista">
+                        <ul>
+                            <li>N° de transacción: 9876-5432</li>
+                            <li>Fecha de compra: 13/11/26</li>
+                            <li>Retiro Válido: Hasta Febrero 2027</li>
+                            <li>Tipo de Ticket: Golden Ticket</li>
+                            <li>Estado: A Retirar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Compra 2: Midy Ticket -->
+                <div class="compra-card tipo-midy">
+                    <div class="compra-card-top">
+                        <div class="ticket-badge-box">
+                            <img src="Imagenes/ticket_icono.png" alt="Ícono Ticket">
+                        </div>
+                        <div class="compra-info">
+                            <h4>Midy Ticket</h4>
+                            <p>Cantidad: 1</p>
+                            <p>Válido hasta: Febrero 2027</p>
+                        </div>
+                    </div>
+
+                    <button class="btn-ver-detalles" type="button">
+                     <span>VER DETALLES</span>
+                     <img src="Imagenes/flecha_icono.png" alt="Desplegar detalles" class="flecha-detalle">
+                    </button>
+
+                    <div class="compra-detalles-lista">
+                        <ul>
+                            <li>N° de transacción: 1234-5678</li>
+                            <li>Fecha de compra: 13/11/26</li>
+                            <li>Retiro Válido: Hasta Febrero 2027</li>
+                            <li>Tipo de Ticket: Midy Ticket</li>
+                            <li>Estado: A Retirar</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Aviso de Caducidad de Retiros -->
+            <div class="aviso-caducidad-titulo">
+                <p>Aviso: Caducidad de retiros</p>
+            </div>
+            <div class="aviso-caducidad-texto">
+                <p>El tiempo válido para retirar los pedidos serán de 3 meses como máximo. Pasado ese tiempo dejarán de estar en vigencia y no se darán devoluciones.</p>
+            </div>
+
+        </div>
+        </div>
+
+    
+        <div class="contenedor-volver">
+          <a href="solidario.html" class="btn-pill-violeta">Volver al Sitio</a>
+        </div>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-contenedor">
+
+            <div class="footer-arriba" id="contactomail">
+
+                <div class="grupo-contacto">
+                 <h3>CONTACTANOS:</h3>
+                 <a href="https://workspace.google.com/intl/es-419/gmail/" target="_blank" class="botonmail">stickerfest.ar@gmail.com</a>
+                </div>  
+
+                <div class="grupo-redes">
+                 <h3>SEGUINOS EN REDES:</h3>
+
+                 <div class="redes-enlaces">
+                 <a href="https://www.instagram.com/?hl=es" target="_blank"> <img src="Imagenes/icono_instagram.png" alt="Icono instagram"> stickerfest.ar</a>
+
+                 <a href="https://www.facebook.com/" target="_blank"> <img src="Imagenes/icono_facebook.png" alt="Icono facebook"> Sticker Fest Argentina</a>
+                 </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-abajo">
+
+                <div class="legales-izq">
+                 <img src="Imagenes/estrella_icono.png" alt="Icono estrella" class="iconoestrella">
+                 <a href="#">Políticas de Privacidad</a>
+                 <span class="separador">|</span>
+                 <a href="#">Términos y Condiciones</a>
+                </div>
+
+                <div>
+                 <p class="copyright">© 2026. Sticker Fest Arg. All rights reserved.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    
     <script src="script.js"></script>
+
 </body>
+</html>
