@@ -1021,6 +1021,26 @@ footer {
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
 }
 
+.ver-mas-hint {
+  margin-top: 6px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--color-item);
+  background-color: #F7F7F7;
+  padding: 2px 10px;
+  border-radius: 50px;
+  letter-spacing: 0.3px;
+  position: relative;
+  z-index: 5;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+.timeline-card:hover .ver-mas-hint {
+  background-color: var(--color-item);
+  color: #ffffff;
+}
+
 /* Flecha lateral hacia la línea central */
 .evento-izquierda .timeline-card::after {
   content: "";
