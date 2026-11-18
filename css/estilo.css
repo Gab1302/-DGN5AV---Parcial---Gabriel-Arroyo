@@ -11,6 +11,19 @@
     font-style: normal;
 }
 
+.html, .body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
 .barra {
    background-color: #CC21AC;
   display: flex;
@@ -118,6 +131,8 @@ p {
 
 main{
   background-color: #ffffff;
+  flex: 1 0 auto;
+  width: 100%;
 }
 
 #banner {
@@ -282,6 +297,10 @@ footer {
   color: #ffffff;
   font-family: "Inter", sans-serif;
   padding: 40px 60px 20px 60px;
+  flex-shrink: 0;
+  margin-top: auto;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .footer-contenedor {
