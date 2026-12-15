@@ -4,12 +4,7 @@
     box-sizing:border-box;
 }
 
-@font-face {
-    font-family: "Inter";
-    src: url("../fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
-    font-weight: 100 900;
-    font-style: normal;
-}
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 body {
   margin: 0;
